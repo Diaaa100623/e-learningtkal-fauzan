@@ -2,11 +2,11 @@
 // ==========================================
 // KONEKSI & INISIALISASI DATABASE MYSQL OTOMATIS
 // ==========================================
-$host = getenv('MYSQL_HOST') ?: 'localhost';
-$username = getenv('MYSQL_USER') ?: 'root';
-$password = getenv('MYSQL_PASSWORD') ?: '';
-$dbname = getenv('MYSQL_DATABASE') ?: 'db_child_learning';
-$port = getenv('MYSQL_PORT') ?: '3306';
+$host = getenv('MYSQLHOST') ?: 'localhost';
+$username = getenv('MYSQLUSER') ?: 'root';
+$password = getenv('MYSQLPASSWORD') ?: '';
+$dbname = getenv('MYSQLDATABASE') ?: 'db_child_learning';
+$port = getenv('MYSQLPORT') ?: '3306';
 
 try {
     // Langsung sambungkan ke host, port, dan database yang disediakan Railway
