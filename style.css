@@ -1,0 +1,49 @@
+body { font-family: 'Poppins', sans-serif; background-color: #f1f5f9; }
+.font-arab { font-family: 'Amiri', serif; }
+.hero-bg {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1200');
+    background-size: cover;
+    background-position: center;
+}
+.card-hover:hover { transform: translateY(-4px); transition: all 0.3s ease; }
+
+.fun-gradient-bg {
+    background: linear-gradient(135deg, #fef08a 0%, #fed7aa 35%, #bfdbfe 70%, #bbf7d0 100%);
+    position: relative;
+    overflow: hidden;
+}
+.fun-glass-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 3px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.game-world-bg {
+    background: linear-gradient(180deg, #7dd3fc 0%, #bae6fd 52%, #84cc16 52%, #65a30d 88%, #d97706 88%, #b45309 100%);
+    position: relative;
+    overflow: hidden;
+}
+.game-glass-card {
+    background: rgba(255, 255, 255, 0.32);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+.game-glass-card:hover {
+    background: rgba(255, 255, 255, 0.48);
+    transform: translateY(-6px) scale(1.03);
+}
+.game-glass-card.active-card {
+    background: rgba(255, 255, 255, 0.65);
+    border-color: #ffffff;
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+}
+@keyframes floatCloud {
+    0%, 100% { transform: translateX(0px); }
+    50% { transform: translateX(18px); }
+}
+.cloud-anim { animation: floatCloud 6s ease-in-out infinite; }
