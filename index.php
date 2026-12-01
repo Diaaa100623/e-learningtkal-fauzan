@@ -9,12 +9,9 @@ $dbname = getenv('MYSQL_DATABASE') ?: 'db_child_learning';
 $port = getenv('MYSQL_PORT') ?: '3306';
 
 try {
+    // Langsung sambungkan ke host, port, dan database yang disediakan Railway
     $pdo = new PDO("mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4", $username, $password);
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
-    
-    $pdo->exec("CREATE DATABASE IF NOT EXISTS `$dbname`");
-    $pdo->exec("USE `$dbname`");
-
     $pdo->exec("
         CREATE TABLE IF NOT EXISTS users (
             id INT AUTO_INCREMENT PRIMARY KEY,
